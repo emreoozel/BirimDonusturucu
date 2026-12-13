@@ -1,0 +1,43 @@
+#main{
+    display: flex;
+}
+#container{
+    width: 50%;
+    height: 500px;
+    /* background-color: blue; */
+    margin: 5% 15%;
+    border-radius: 5px;
+}
+#navbar{
+    display: flex;
+    justify-content: space-around;
+    font-size: large;
+    background-color: gray;
+}
+#gecmis{
+    width: 20%;
+    height: 500px;
+    /*background-color: blue;*/
+    margin-top: 5%;
+    border-radius: 5px;
+}
+#gecmis-btn{
+    background-color: gray;
+    font-size: large;
+    text-align: center;
+}
+table{
+    margin: 30px;
+}
+.border{
+    background-color: gray;
+    width: 450px;
+    border-radius: 5px;
+    margin-left: 95px;
+}
+select{
+    width: 100px;
+}
+button{
+    width: 160px;
+}
